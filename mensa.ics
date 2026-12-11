@@ -2,45 +2,28 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Mensa Stuttgart Vaihingen//
 BEGIN:VEVENT
-SUMMARY:Nudel mit\, Hackfleischröllchen
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261210T203202Z
-UID:2026-12-10-mensa-stuttgart-vaihingen@maxmanager.xyz
-DESCRIPTION:Suppe: Gemüserahmsuppe\n1: Nudel mit Rucola-Sonnenblumenkernp
- esto\nAktionsessen vegan: Veganer Linsen-Gemüse-Braten - mit Bratensauce 
- \, Rotkraut und Kartoffelknödel\nAll-Time-Classic vegan: Linsen - und veg
- ane Spätzle\nAll-Time-Classic tierisch: Linsen - und Spätzle mit Saiten\
- nLoaded Fries: Loaded Fries mit Sojabolognese\nLoaded Fries: Loaded Fries 
- mit Bratensauce und Mozzarella\nLoaded Fries: Loaded Fries mit Hähnchenst
- reifen\,Sweet Chili und Mango Salsa\n4: Hackfleischröllchen - mit Pfeffer
- rahmsauce und Nudel\nGemüse: Bohnen-Paprika-Gemüse\nBeilage 1: Pommes fr
- ites\nBeilage 2: Spätzle\nDessert 1: Veganer Himbeerquark\nDessert 2: Bir
- ne-Quitte Mascarponecreme\nUpdated: 2026-12-10 21:32:02 CET
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sojageschnetzeltes\, Paniertes\, Ramen mit\, Ramen mit
+SUMMARY:Sojageschnetzeltes\, Paniertes
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261210T203202Z
+DTSTAMP:20261211T214035Z
 UID:2026-12-11-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Linsensuppe\n1: Sojageschnetzeltes indische Art - und D
- uftreis\nAll-Time-Classic vegan: Linsen - und vegane Spätzle\nAll-Time-Cl
- assic tierisch: Linsen - und Spätzle mit Saiten\nLoaded Fries: Loaded Fri
- es mit Hähnchenstreifen\,Sweet Chili und Mango Salsa\nLoaded Fries: Loade
- d Fries mit Bratensauce und Mozzarella\nLoaded Fries: Loaded Fries mit Soj
- abolognese\n4: Paniertes Seelachsfilet - mit Remouladensauce und Kartoffel
- salat\n5: Ramen mit Mienudeln und Hähnchen\nTagesangebot 6: Ramen mit Mie
- nudeln und Tofu\nGemüse: Rahmkarotten\nBeilage 1: Pommes frites\nBeilage 
- 2: Duftreis\nBeilage 3: Kartoffelsalat\nStärkebeilage 4: Spätzle\nDesser
- t 1: Pfirsichjoghurt\nDessert 2: Karamellpudding\nUpdated: 2026-12-10 21:3
- 2:02 CET
+ uftreis\nAktionsessen: Ramen mit Mienudeln und Hähnchen\nAktionsessen veg
+ an: Ramen mit Mienudeln und Tofu\nAll-Time-Classic vegan: Linsen - und veg
+ ane Spätzle\nAll-Time-Classic tierisch: Linsen - und Spätzle mit Saiten\
+ nLoaded Fries: Loaded Fries mit Hähnchenstreifen\,Sweet Chili und Mango S
+ alsa\nLoaded Fries: Loaded Fries mit Bratensauce und Mozzarella\nLoaded Fr
+ ies: Loaded Fries mit Sojabolognese\n4: Paniertes Seelachsfilet - mit Remo
+ uladensauce und Kartoffelsalat\nGemüse: Rahmkarotten\nBeilage 1: Pommes f
+ rites\nBeilage 2: Duftreis\nBeilage 3: Kartoffelsalat\nStärkebeilage 4: S
+ pätzle\nDessert 1: Pfirsichjoghurt\nDessert 2: Karamellpudding\nUpdated: 
+ 2026-12-11 22:40:35 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hirsecurry-Pfanne\, Hähnchenbrustfilet
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261210T203202Z
+DTSTAMP:20261211T214035Z
 UID:2026-12-14-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Karottencremesuppe\n1: Hirsecurry-Pfanne mit Soja-Würz
  dip\nAll-Time-Classic tierisch: Allgäuer Käsespätzle - mit Zwiebelschme
@@ -49,13 +32,13 @@ DESCRIPTION:Suppe: Karottencremesuppe\n1: Hirsecurry-Pfanne mit Soja-Würz
  Guacamole und Tomatensalsa\n4: Hähnchenbrustfilet - mit Curry-Kokos-Sauce
   und Reis\nGemüse: Erbsen\nBeilage 1: Pommes frites\nBeilage 2: Reis\nDes
  sert 1: Erdbeerjoghurt\nDessert 2: Veganes Schokoladen - Zimt Mousse\nUpda
- ted: 2026-12-10 21:32:02 CET
+ ted: 2026-12-11 22:40:35 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Chili sin\, Schweinebraten
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261210T203202Z
+DTSTAMP:20261211T214035Z
 UID:2026-12-15-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Weiße Bohnensuppe\n1: Chili sin Carne - und Reis\nAll-
  Time-Classic tierisch: Allgäuer Käsespätzle - mit Zwiebelschmelze\nLoad
@@ -64,13 +47,13 @@ DESCRIPTION:Suppe: Weiße Bohnensuppe\n1: Chili sin Carne - und Reis\nAll-
   und Tomatensalsa\n3: Schweinebraten - mit Bratensauce \, Rotkraut und Kar
  toffelknödel\nGemüse: Pariser Karotten\nBeilage 1: Pommes frites\nBeilag
  e 2: Kartoffelknödel\nDessert 1: Käsesahne Creme\nDessert 2: Veganer Gri
- eßpudding mit Pfirsich\nUpdated: 2026-12-10 21:32:02 CET
+ eßpudding mit Pfirsich\nUpdated: 2026-12-11 22:40:35 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Penne\, Hähnchen-Döner
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261210T203202Z
+DTSTAMP:20261211T214035Z
 UID:2026-12-16-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Curry-Kokos-Suppe\n1: Penne - an Tomatensugo mit Kräut
  ern\nAll-Time-Classic tierisch: Allgäuer Käsespätzle - mit Zwiebelschme
@@ -79,13 +62,13 @@ DESCRIPTION:Suppe: Curry-Kokos-Suppe\n1: Penne - an Tomatensugo mit Kräut
  ed Fries mit Sojabolognese\n4: Hähnchen-Döner - mit Joghurt-Knoblauch-Di
  p\nGemüse: Rahmblumenkohl\nBeilage 1: Pommes frites\nDessert 1: Veganer H
  afer Schokopudding\nDessert 2: Buttermilchdessert Mango\nUpdated: 2026-12-
- 10 21:32:02 CET
+ 11 22:40:35 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Grünkernragout\, Scharfe Chicken
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261210T203202Z
+DTSTAMP:20261211T214035Z
 UID:2026-12-17-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Kartoffelsuppe\n1: Grünkernragout mit Kichererbsen - u
  nd Dinkelvollkornbrötchen\nAll-Time-Classic tierisch: Allgäuer Käsespä
@@ -94,13 +77,13 @@ DESCRIPTION:Suppe: Kartoffelsuppe\n1: Grünkernragout mit Kichererbsen - u
  lla\nLoaded Fries: Loaded Fries mit Sojabolognese\n3: Scharfe Chicken Wing
  s - mit Farmersalat und Country Potatoes\nGemüse: Broccoli\nBeilage 1: Po
  mmes frites\nDessert 1: Creme mit Tiramisu-Geschmack\nDessert 2: Vegane Wa
- ldbeerencreme\nUpdated: 2026-12-10 21:32:02 CET
+ ldbeerencreme\nUpdated: 2026-12-11 22:40:35 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Spaghetti\, Fischstäbchen
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261210T203202Z
+DTSTAMP:20261211T214035Z
 UID:2026-12-18-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Erbsencremesuppe\n1: Spaghetti mit Sojabolognese\nAll-T
  ime-Classic tierisch: Allgäuer Käsespätzle - mit Zwiebelschmelze\nLoade
@@ -109,13 +92,13 @@ DESCRIPTION:Suppe: Erbsencremesuppe\n1: Spaghetti mit Sojabolognese\nAll-T
  und Tomatensalsa\n3: Fischstäbchen - mit Remouladensauce und Kartoffelsal
  at\nGemüse: Kaisergemüse\nBeilage 1: Kartoffelsalat\nBeilage 2: Pommes f
  rites\nDessert 1: Mousse mit Mango- Joghurt- Geschmack\nDessert 2: Nuss-No
- ugat-Pudding\nUpdated: 2026-12-10 21:32:02 CET
+ ugat-Pudding\nUpdated: 2026-12-11 22:40:35 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gnocchi\, Hähnchengyros
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261210T203202Z
+DTSTAMP:20261211T214035Z
 UID:2026-12-21-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Tomatensuppe\n1: Gnocchi - mit Tomatensauce und Rucolag
  arnitur\nAll-Time-Classic vegan: Vegane Maultaschen - mit Zwiebelschmelze 
@@ -125,13 +108,13 @@ DESCRIPTION:Suppe: Tomatensuppe\n1: Gnocchi - mit Tomatensauce und Rucolag
  d Fries mit Hähnchendöner und Sauerrahm\n3: Hähnchengyros - mit Tzatzik
  i und Pommes frites\nGemüse: Karotten-Erbsen-Gemüse\nBeilage 1: Pommes f
  rites\nDessert 1: Kirschjoghurt\nDessert 2: Creme mit Stracciatella-Geschm
- ack\nUpdated: 2026-12-10 21:32:02 CET
+ ack\nUpdated: 2026-12-11 22:40:35 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blumenkohl-Kartoffel-Curry\, Gebackener
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261210T203202Z
+DTSTAMP:20261211T214035Z
 UID:2026-12-22-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Pilzcremesuppe\n1: Blumenkohl-Kartoffel-Curry - und Rei
  s\nAll-Time-Classic vegan: Vegane Maultaschen - mit Zwiebelschmelze und Ka
@@ -142,6 +125,6 @@ DESCRIPTION:Suppe: Pilzcremesuppe\n1: Blumenkohl-Kartoffel-Curry - und Rei
  nsauce mit grobem Senf und Kartoffelsalat\nGemüse: Rahmblumenkohl\nBeilag
  e 1: Pommes frites\nBeilage 2: Kartoffelsalat\nDessert 1: Mousse mit Limon
  e-Joghurt-Geschmack\nDessert 2: Veganes Mousse au chocolat\nUpdated: 2026-
- 12-10 21:32:02 CET
+ 12-11 22:40:35 CET
 END:VEVENT
 END:VCALENDAR
