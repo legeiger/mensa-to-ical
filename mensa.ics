@@ -5,28 +5,41 @@ BEGIN:VEVENT
 SUMMARY:Gnocchi\, Hähnchengyros
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-DTSTAMP:20261220T103323Z
+DTSTAMP:20261221T123318Z
 UID:2026-12-21-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Tomatensuppe\n1: Gnocchi - mit Tomatensauce und Rucolag
- arnitur\nAll-Time-Classic vegan: Vegane Maultaschen - mit Zwiebelschmelze 
- und Kartoffelsalat\nAll-Time-Classic tierisch: Maultaschen - mit Zwiebelsa
- uce und Kartoffelsalat\n3: Hähnchengyros - mit Tzatziki und Pommes frites
- \nGemüse: Karotten-Erbsen-Gemüse\nBeilage 1: Pommes frites\nDessert 1: K
- irschjoghurt\nDessert 2: Creme mit Stracciatella-Geschmack\nUpdated: 2026-
- 12-20 11:33:23 CET
+ arnitur\nAll-Time-Classic vegan: Vegane Maultaschen - mit Zwiebelsauce und
+  Kartoffelsalat\nAll-Time-Classic tierisch: Maultaschen - mit Zwiebelsauce
+  und Kartoffelsalat\n3: Hähnchengyros - mit Tzatziki und Pommes frites\nG
+ emüse: Karotten-Erbsen-Gemüse\nBeilage 1: Pommes frites\nDessert 1: Kirs
+ chjoghurt\nDessert 2: Creme mit Stracciatella-Geschmack\nUpdated: 2026-12-
+ 21 13:33:18 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Blumenkohl-Kartoffel-Curry\, Gebackener
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261220T103323Z
+DTSTAMP:20261221T123318Z
 UID:2026-12-22-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Pilzcremesuppe\n1: Blumenkohl-Kartoffel-Curry - und Rei
- s\nAll-Time-Classic vegan: Vegane Maultaschen - mit Zwiebelschmelze und Ka
- rtoffelsalat\nAll-Time-Classic tierisch: Maultaschen - mit Zwiebelsauce un
- d Kartoffelsalat\n3: Gebackener Fleischkäse - an Bratensauce mit grobem S
- enf und Kartoffelsalat\nGemüse: Rahmblumenkohl\nBeilage 1: Pommes frites\
- nBeilage 2: Kartoffelsalat\nDessert 1: Mousse mit Limone-Joghurt-Geschmack
- \nDessert 2: Veganes Mousse au chocolat\nUpdated: 2026-12-20 11:33:23 CET
+ s\nAll-Time-Classic vegan: Vegane Maultaschen - mit Zwiebelsauce und Karto
+ ffelsalat\nAll-Time-Classic tierisch: Maultaschen - mit Zwiebelsauce und K
+ artoffelsalat\n3: Gebackener Fleischkäse - an Bratensauce mit grobem Senf
+  und Kartoffelsalat\nGemüse: Rahmblumenkohl\nBeilage 1: Pommes frites\nBe
+ ilage 2: Kartoffelsalat\nDessert 1: Mousse mit Limone-Joghurt-Geschmack\nD
+ essert 2: Veganes Mousse au chocolat\nUpdated: 2026-12-21 13:33:18 CET
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spinatnudeln\, Maultaschen
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+DTSTAMP:20261221T123318Z
+UID:2027-01-04-mensa-stuttgart-vaihingen@maxmanager.xyz
+DESCRIPTION:Suppe: Karottencremesuppe\n1: Spinatnudeln\nAll-Time-Classic v
+ egan: Vegane Wurst - mit Currysauce und Pommes frites\nAll-Time-Classic ti
+ erisch: Currywurst - mit Currysauce und Pommes frites\n3: Maultaschen - mi
+ t Zwiebelsauce und Kartoffelsalat\nGemüse: Erbsen\nBeilage 1: Pommes frit
+ es\nBeilage 2: Kartoffelsalat\nDessert 1: Nuss-Nougat-Pudding\nDessert 2: 
+ Heidelbeerjoghurt\nUpdated: 2026-12-21 13:33:18 CET
 END:VEVENT
 END:VCALENDAR
