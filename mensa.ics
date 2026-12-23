@@ -2,37 +2,23 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Mensa Stuttgart Vaihingen//
 BEGIN:VEVENT
-SUMMARY:Blumenkohl-Kartoffel-Curry\, Gebackener
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-DTSTAMP:20261222T122239Z
-UID:2026-12-22-mensa-stuttgart-vaihingen@maxmanager.xyz
-DESCRIPTION:Suppe: Pilzcremesuppe\n1: Blumenkohl-Kartoffel-Curry - und Rei
- s\nAll-Time-Classic vegan: Vegane Maultaschen - mit Zwiebelsauce und Karto
- ffelsalat\nAll-Time-Classic tierisch: Maultaschen - mit Zwiebelsauce und K
- artoffelsalat\n3: Gebackener Fleischkäse - an Bratensauce mit grobem Senf
-  und Kartoffelsalat\nGemüse: Rahmblumenkohl\nBeilage 1: Pommes frites\nBe
- ilage 2: Kartoffelsalat\nDessert 1: Veganer Bananenquark\nUpdated: 2026-12
- -22 13:22:39 CET
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Spinatnudeln\, Maultaschen
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261222T122239Z
+DTSTAMP:20261223T115806Z
 UID:2027-01-04-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Karottencremesuppe\n1: Spinatnudeln\nAll-Time-Classic v
  egan: Vegane Wurst - mit Currysauce und Pommes frites\nAll-Time-Classic ti
  erisch: Currywurst - mit Currysauce und Pommes frites\n3: Maultaschen - mi
  t Zwiebelsauce und Kartoffelsalat\nGemüse: Erbsen\nBeilage 1: Pommes frit
  es\nBeilage 2: Kartoffelsalat\nDessert 1: Nuss-Nougat-Pudding\nDessert 2: 
- Heidelbeerjoghurt\nUpdated: 2026-12-22 13:22:39 CET
+ Heidelbeerjoghurt\nUpdated: 2026-12-23 12:58:06 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Indisches\, Seelachs Nuggets
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261222T122239Z
+DTSTAMP:20261223T115806Z
 UID:2027-01-05-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Weiße Bohnensuppe\n1: Indisches Auberginencurry mit Ki
  chererbsenreis\nAll-Time-Classic vegan: Vegane Wurst - mit Currysauce und 
@@ -40,6 +26,6 @@ DESCRIPTION:Suppe: Weiße Bohnensuppe\n1: Indisches Auberginencurry mit Ki
  Pommes frites\n4: Seelachs Nuggets - mit Honig-Senf-Dip und Steakhouse fri
  tes\nGemüse: Fingermöhren\nBeilage 1: Reis\nBeilage 2: Steakhouse frites
  \nDessert 1: Veganer Pudding mit Vanille-Geschmack und Himbeersauce\nDesse
- rt 2: Früchtemüsli\nUpdated: 2026-12-22 13:22:39 CET
+ rt 2: Früchtemüsli\nUpdated: 2026-12-23 12:58:06 CET
 END:VEVENT
 END:VCALENDAR
