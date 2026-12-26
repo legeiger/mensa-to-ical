@@ -5,20 +5,20 @@ BEGIN:VEVENT
 SUMMARY:Spinatnudeln\, Maultaschen
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261225T115458Z
+DTSTAMP:20261226T112501Z
 UID:2027-01-04-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Karottencremesuppe\n1: Spinatnudeln\nAll-Time-Classic v
  egan: Vegane Wurst - mit Currysauce und Pommes frites\nAll-Time-Classic ti
  erisch: Currywurst - mit Currysauce und Pommes frites\n3: Maultaschen - mi
  t Zwiebelsauce und Kartoffelsalat\nGemüse: Erbsen\nBeilage 1: Pommes frit
  es\nBeilage 2: Kartoffelsalat\nDessert 1: Nuss-Nougat-Pudding\nDessert 2: 
- Heidelbeerjoghurt\nUpdated: 2026-12-25 12:54:58 CET
+ Heidelbeerjoghurt\nUpdated: 2026-12-26 12:25:01 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Indisches\, Seelachs Nuggets
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-DTSTAMP:20261225T115458Z
+DTSTAMP:20261226T112501Z
 UID:2027-01-05-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Weiße Bohnensuppe\n1: Indisches Auberginencurry mit Ki
  chererbsenreis\nAll-Time-Classic vegan: Vegane Wurst - mit Currysauce und 
@@ -26,13 +26,13 @@ DESCRIPTION:Suppe: Weiße Bohnensuppe\n1: Indisches Auberginencurry mit Ki
  Pommes frites\n4: Seelachs Nuggets - mit Honig-Senf-Dip und Steakhouse fri
  tes\nGemüse: Fingermöhren\nBeilage 1: Reis\nBeilage 2: Steakhouse frites
  \nDessert 1: Veganer Pudding mit Vanille-Geschmack und Himbeersauce\nDesse
- rt 2: Früchtemüsli\nUpdated: 2026-12-25 12:54:58 CET
+ rt 2: Früchtemüsli\nUpdated: 2026-12-26 12:25:01 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gemüse-Knusperfrikadelle\, Hähnchen Cordon
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261225T115458Z
+DTSTAMP:20261226T112501Z
 UID:2027-01-07-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Indische Curry suppe\n1: Gemüse-Knusperfrikadelle - Co
  cktaildip an Vollkornnudelsalat\nAll-Time-Classic vegan: Vegane Wurst - mi
@@ -40,13 +40,13 @@ DESCRIPTION:Suppe: Indische Curry suppe\n1: Gemüse-Knusperfrikadelle - Co
  t Currysauce und Pommes frites\n3: Hähnchen Cordon bleu - und Pommes frit
  es\nGemüse: Rahmblumenkohl\nBeilage 1: Pommes frites\nBeilage 2: Vollkorn
  nudelsalat\nDessert 1: Veganer Himbeerquark\nDessert 2: Sahneschokopudding
- \nUpdated: 2026-12-25 12:54:58 CET
+ \nUpdated: 2026-12-26 12:25:01 CET
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Spaghetti\, Hokifilet
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261225T115458Z
+DTSTAMP:20261226T112501Z
 UID:2027-01-08-mensa-stuttgart-vaihingen@maxmanager.xyz
 DESCRIPTION:Suppe: Blumenkohlcremesuppe\n1: Spaghetti aglio e olio\nAll-Ti
  me-Classic vegan: Vegane Wurst - mit Currysauce und Pommes frites\nAll-Tim
@@ -54,6 +54,6 @@ DESCRIPTION:Suppe: Blumenkohlcremesuppe\n1: Spaghetti aglio e olio\nAll-Ti
  filet mit Brokkoligemüse\, gerösteten Kartoffeln - und Senf-Kräuter-Dip
  \nGemüse: Broccoli\nBeilage 1: Bratkartoffeln\nBeilage 2: Pommes frites\n
  Beilage 3: Reis\nDessert 1: Panna Cotta mit Erdbeermus\nDessert 2: Schokol
- adenpudding mit Birne\nUpdated: 2026-12-25 12:54:58 CET
+ adenpudding mit Birne\nUpdated: 2026-12-26 12:25:01 CET
 END:VEVENT
 END:VCALENDAR
